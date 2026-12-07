@@ -1,0 +1,474 @@
+Beginner's Guide to Dropshipping
+This guide is being written by the members of r/Dropshipping with the aid of the mods in order to help newcomers find valuable information, avoid scammers, and get off to a more successful start in their Dropshipping endeavors.
+
+This document is: A WORK IN PROGRESS - more will be added over the coming weeks as we build it together. If there is a topic you want covered please leave a comment below or start a discussion in the sub.
+
+Navigation Guide
+(highlight and search document for the heading you want to jump to)
+
+I. Introduction
+
+Definition of Dropshipping
+
+The First Sale Doctrine and Dropshipping
+
+Types of Dropshipping
+
+Benefits of Dropshipping
+
+Challenges of Dropshipping
+
+How to use This Subreddit to Become a Better Dropshipper
+-- How to Detect a Reddit Scammer/Spammer
+-- General Tips on Using The Sub
+II. Starting Your Dropshipping Business
+
+Selecting a Platform for Your Store
+
+Preferred Apps for Shopify
+
+How to Select a Niche
+-- How do you know which niche to target?
+-- How narrow or broad should your niche be?
+
+How to Find a Winning Product -- What is a Winning Dropshipping Product Anyways?
+-- Where to Find Winning Products for Dropshipping
+-- Should you start with only one product or build a massive store overnight?
+III. Marketing Your Dropshipping Store / Products
+
+Possible Marketing Channels
+
+What Marketing Channels Other Dropshippers Find Successful
+
+Known Successful Marketing Approaches
+
+I. Introduction
+Definition of Dropshipping
+A method of retail sales where the store does not maintain a physical inventory of products in stock but instead purchases the item from a third-party (typically the manufacturer or wholesaler) every time they make a sale and have the third-party ship it directly to the end consumer.
+
+The First Sale Doctrine and Dropshipping
+The First Sale Doctrine is a USA legal principle that allows the buyers of a product to resell that product no matter what the copyright holder desires. This is incredibly important for dropshippers to understand.
+
+From the Justice.gov website: "The first sale doctrine, codified at 17 U.S.C. § 109, provides that an individual who knowingly purchases a copy of a copyrighted work from the copyright holder receives the right to sell, display or otherwise dispose of that particular copy, notwithstanding the interests of the copyright owner. The right to distribute ends, however, once the owner has sold that particular copy. See 17 U.S.C. § 109(a) & (c). Since the first sale doctrine never protects a defendant who makes unauthorized reproductions of a copyrighted work, the first sale doctrine cannot be a successful defense in cases that allege infringing reproduction."
+
+read more here: https://www.justice.gov/archives/jm/criminal-resource-manual-1854-copyright-infringement-first-sale-doctrine
+
+In essence the First Sale Doctrine allows the owner of a legally-purchased copy of a copyrighted item to sell or transfer that particular copy without obtaining permission from the copyright holder. This means that once a person lawfully purchases a copyrighted product, they have the right to resell it without infringing on the copyright owner's exclusive rights. You've seen this at resale shops, garage sales, online auctions, etc...
+
+In the context of dropshipping, the First Sale Doctrine can be relevant because it allows dropshippers to sell products that they have legally acquired from a supplier without obtaining permission from the copyright holder. As long as the dropshipper has legally purchased the products and the products are genuine, they can be resold without infringing on the copyright owner's exclusive rights.
+
+However, it's important to note that the First Sale Doctrine has its limitations. For example, it doesn't protect dropshippers who sell counterfeit or pirated products. If a dropshipper sells counterfeit or pirated products, they could still face legal action from the copyright owner. Copyright owners might also try and limit the usage of their copyrighted works from unauthorized dropshippers including photography, video, marketing materials, and other copyrighted works related to the product being sold.
+
+In addition, some copyright owners may try to limit the application of the First Sale Doctrine by imposing restrictions on the resale of their products. For example, some software manufacturers include license agreements that prohibit the resale of their products. In these cases, dropshippers would need to comply with the terms of the license agreement or risk infringing on the copyright owner's exclusive rights.
+
+When starting your dropshipping venture the First Sale Doctrine can be an important legal principle for you to understand and navigate, as it can impact your ability to sell certain products without infringing on the copyright owner's exclusive rights.
+
+Example in the Wild:
+There's an example out of Texas where an entrepreneur started selling products from the gas station Buc-ee's who does not have their own online store. Buc-ee's can't stop the resale, but they were able to request that the seller change the name of the store so that it did not confuse consumers that the store might be official. That entrepreneur visits their local Buc-ee's once per week, takes photos, selects new products to sell, and charges a fee to buyers for their efforts. (note: This isn't exactly dropshipping since the merchant buys the product at retail then ships it themselves. It is merely an example of the First Sale Doctrine being applied currently)
+
+Types of Dropshipping
+There are a lot of different configurations that all fall under the umbrella of 'dropshipping'. Here we are just trying to give you some basic descriptions of some of the main ones:
+
+Classic Dropshipping - Simple enough, you sell a product at markup and order it from the manufacturer/wholesaler and they ship it to your customer for you. Most often this is done via ecommerce and is designed so the company has almost zero overhead outside of marketing materials.
+
+Print on Demand Dropshipping - In this configuration a garment / object printing company uses expensive direct to product printing machines to print orders but also keeps the garments / objects in stock, ships them out on your behalf, and may also offer automation to keep your website / storefront updated. Note: this might also include a 3d-printing company or waterjet company
+
+Private-Label Dropshipping - This is where a product is produced when your order comes in then packaged in a type of packaging you specify and your label added to the packaging before being shipped to your customer on your behalf.
+
+Retail Extension Dropshipping - In this configuration a dropshipping merchant partners with a brick and mortar store that has no desire to run an online operation. They make a custom deal with this store and then sell their products online at a markup. When a sale comes through, the retail store fulfills it.
+
+Product Creation Dropshipping - This is where a merchant might bundle products or pieces from the inventory of a supplier to create an entirely new product, sell that product via their website, and then have all of the pieces shipped out by the supplier to the customer. This is extremely rare.
+
+Virtual Kitchen Dropshipping - In this configuration a local virtual kitchen is used to create food orders on-demand for your customers based on a recipe you create. The food is then typically also shipped/delivered by the kitchen or a delivery company they or you have an agreement with.
+
+Showroom Dropshipping - In this type of Dropshipping, often referred to as "Factory Direct", a physical retail showroom is built where consumers can touch and feel examples of merchandise, but the merchant orders the product directly from the manufacturer instead of selling the floor model or a model from their own warehouse. This has become extremely common with furniture retail allowing smaller furniture stores to sell more inventory and have far lower overhead. Some argue this is not exactly dropshipping since the merchant sometimes has to purchase a small amount of inventory and sometime sells the floor model (especially when it is outdated). This is unlikely a good fit for a first time dropshipper.
+
+Sales Rep Dropshipping - Most frequently this is done using commissioned sales representatives who go door to door selling a product or selection of products. Once the order is received by the sales representative they hand it off to a fulfillment team who then order it from the supplier to be shipped. This type is cumbersome to get started but might fit in certain areas. For example Quill sends reps door to door in office buildings taking orders for office supplies, since they are owned by Staples the office supplies are then shipped from a nearby Staples retail store or warehouse. Quill is not a dropshipper, but the same tactic is applicable, with a similar markup scheme. Like Showroom Dropshipping this would require a tremendous amount of effort and is probably most often not worth it. While door to door is the main way this is/has been applied it could also be done via catalog or phone calls where a sales rep is assigned to a client and takes the orders. What makes this tick is the human to human connection between the sales rep and the target client. It gets messy when the sales reps leave (which happens often) or the client's needs are changing quickly. Unless you have an amazing face to face personality, a big ticket item that is frequently needed and can be easily marked up 50% to 75%, and a known target customer group that is largely stationary, this is probably not a great fit.
+
+Benefits of Dropshipping
+Less Upfront Capital Required - Since you do not need to purchase bulk inventory to start dropshipping your costs will be far lower than starting a traditional retail store or ecommerce store.
+
+Easy to Start - With dropshipping you won't have to worry about things like packaging, shipping, managing a warehouse, managing inbound returns (unless you choose to), or keeping your products in stock.
+
+Low Overhead - Since you are not keeping inventory in stock you have a much lower overhead to worry about. You do not need a 3PL of fulfillment service, have to build or rent a warehouse, have to pay warehouse workers, have to establish your own logistics, have to license warehousing software or robots, etc...
+
+Flexible Location - With Dropshipping you can do it from anywhere. You can be in a beach house in Bali selling winter coats in Canada.
+
+Wide Selection of Products to Sell - As a dropshipper you can sell virtually anything that is in stock and doesn't have any legal issues surrounding it (i.e. copyright infringing products). This gives dropshipping businesses ultimate control over what products they do and do not list.
+
+More Free Time / Or Side Income - Once you have built a successful dropshipping operation you can stop working your full-time job and spend more free time doing what you want if you wish OR you can use dropshipping as a "side hustle" to make side income. This is because once smoothed out and working correctly, dropshipping can be incredibly efficient to operate. This is especially true for dropshipping stores that sell only a few items and those items are not just trending at the moment. Of course, once you find success in dropshipping you might want to devote more time to it, but the reality is that it is possible to take control of your own time versus a more traditional 9 to 5 work model.
+
+Easier to Test - Because you have such little overhead and requirements, you can test out a dropshipping model quickly, easily, and inexpensively.
+
+Easier to Scale - In many ways dropshippping is easier to scale than a traditional retail or ecommerce operation. Again, this largely goes back to lacking physical inventory. As long as your process of making a sale and then ordering from the provider is smooth, scaling can be done with far lower effort.
+
+Challenges of Dropshipping
+No Inventory Control - Since you are not manufacturing the products or buying in bulk, popular products will not always be available from your supplier. For example a new streetwear t-shirt brand gets hot suddenly and you list it for sale on your website as in stock but they sell out quickly. Having to adjust your own inventory controls separate to the marketplace can be time consuming and cumbersome. This might also lead to erroneous sales, a poor customer experience, and bad online reviews / word of mouth about your store. There are some ways to mitigate or automate this, but most of them are still not great or have gone out of business. This is something you want to have a complete understanding of for every product you list for sale.
+
+Low Profit Margins - The biggest drawback to a dropshipping operation is that you frequently will have to operate on thin or low profit margins. This gives you very little room for error and less budget for marketing/advertising.
+
+Low Barrier to Entry - Because dropshipping is so easy to start doing, once a succesful niche has been identified it can quickly get burried in competition that spent almost nothing to get started. Because of the low barrier to entry those competitors oftentimes will drive pricing down in the space and can survive on much thinner margins if they can sell at increased volumes due to the lower pricing.
+
+Shipping Issues - No warehouse, no 3PL or fulfillment service, means no control over the shipping. If you source from different suppliers (or even the same supplier with their own issues keeping products in stock) then you are going to run into issues and complaints from customers when it comes to shipping times/speed, and quality of delivery. That's just part of the game. To counter this you should buy your own products periodically to experience what your customers might experience and find ways to improve the customer experience from that angle.
+
+Branding is Much Harder - It is extremely difficult to brand a dropshipping store largely due to the fact that you won't have any retail signage or customized packaging. Difficult, but not impossible. Affiliates have long had this problem as well, and it is easily overcome with content marketing and content curation, but these can be expensive to perform and you have to invest in what the brand means as well.
+
+Supply Chain Issues - When a problem happens in one of your many supply chains, as was a frequent occurrence during the COVID pandemic, consumers will look to you for help. You need to be prepared to make up for lost deliveries, broken items, etc... This problem grows exponentially the more products you carry from different suppliers.
+
+Hard to Find a Niche / Segment - Because of how easy dropshipping is to get started, the mind-bogglingly amount of products available, and the various other drawbacks mentioned above - it can be extremely difficult for a dropshipper to find a niche or segment and settle into it. First timers might feel the temptation to sell a myriad of different unrelated products as if they were their own mini-Walmart or mini-Amazon. Fighting that temptation and sorting through all of the available options to find a specific product or set of products can be difficult.
+
+Platform Policies and Rules - Some (or every) platform (i.e. eBay, Etsy, FB Marketplace, Amazon, FB Ads, etc...) where you can sell products may have rules dramatically limiting how you can build your dropshipping business. Make sure you familiarize yourself with these rules and policies before you start building on a platform, because if you are in violation they can easily delete it all and send you back to square 0.
+
+How to use This Subreddit to Become a Better Dropshipper
+No lies, this sub (and others dedicated to the industry) are filled with spammers and scammers. They compound the difficulty in making dropshipping work as they often: provide low quality help/tools, try to sell stolen works, repeat basic knowledge about the industry, are not experts or even experienced in retail/ecommerce/dropshipping.
+
+Your mods (and Automod) work hard to remove these bad actors, but we can only do so much and ultimately a handful always slip through the cracks.
+
+How to Detect a Reddit Scammer/Spammer
+In general, it helps to be really skeptical of anyone's motives in this space, but here are some tips to help you avoid the scammers that want to steal your money and derail your journey.
+
+Before you start believing someone look at their account. Scammers and Spammers almost always have to create new accounts as they get banned by mods/admins frequently. A new account with low comment karma and a lot of comments that look identical or really similar should be a massive red flag.
+
+Look for clues in what they are selling / promoting. Scammers and spammers often try to do the least amount of work possible to rip you off. A big red flag is if they are trying to give you a course/ebook/webinar created by someone else. If they are giving it free, it's probably malware; if they are selling it then it could be outdated/incomplete and most likely is stolen (i.e. ill gotten gains). If they are promoting a website or SaaS or dropshipping related service then examine their motives and their connection.
+
+Did they ask you to DM them or did they DM you? This is almost exclusively going to be spam or scam related activity. Real businesses in dropshipping / retail / wholesale are either too damn busy for one-on-one DM conversations or they have a web team dedicated to these conversations that would be explained on their website, in videos, and across social media. Everything else is probably not worth it.
+
+Are you being shown some eye-popping hard to believe Shopify sales screenshot or video? This is a big one for scammers, they like to show a stolen or faked Shopify sales dashboard screenshot that has $x,xxx,xxx in sales over a 30-day period and claim to have the golden ticket for you to get the same amount for some low price. It sounds tempting and could be true, but it's probably snake oil and fraud instead.
+
+General Tips on Using The Sub
+Always flair your posts! - (note: this is now a requirement) While new to the subreddit, flairing allows users who come here to be helpful with others a way to easily find your post and get involved in the conversation. Anyone requesting a site review, a product review, or marketing/copy/etc... review should use the "Review Request" post flair. Anyone trying to buy or sell a service (even if offered for free) should use the "Marketplace" flair. If you're asking a single question use the "Question" flair and if you're trying to start a discussion about an industry topic use the "Discussion" flair.
+
+Stop being so dang vague! - A lot of posters to this subreddit only give partial information in their posts. For example "I'm having trouble with Facebook Ads, thoughts?" This is low quality and anyone who is skilled in this industry and interested in helping others will just keep moving right past it. Get detailed with your questions and discussion topics and you'll likely get more back in return.
+
+For those trying to promote their Mentorship/Agent/Designer/Marketing/etc... other services. - Spamming the same comment over and over again will GET YOU BANNED. Please engage in AUTHENTIC discussion in this sub or leave. IF a link to your website is appropriate and naturally fits a conversation, then posting it is fine. Please walk a thin line and lean to the side of not spamming comments.
+
+Stop trying to post exact-match anchor text SEO spam! - Using our sub to make a long-form post using ChatGPT then linking one of those words to your website/page is really dumb. First off it doesn't work and probably hasn't since about 2009, Secondly the moment a mod sees it we will mark the post as spam and ban your account. Instead create engaging content for the sub, again if your link is a natural fit to the content or has more information then it would be naturally appropriate to include it.
+
+No one is going to give you all of the secrets in one post! - Not a single soul ever made money in this industry just doing what someone on Reddit told them to. If you want to build a business and be profitable you are going to have to do a lot of work on your own and learn a lot as you go. Do not make posts here asking tons of novice questions hoping the Jeff Bezos of Dropshipping will see it, take pity on you, and give you the secrets to being a millionaire. There is actually a secret and here it is - it is hard work. Instead, use our sub to ask SPECIFIC questions when you get stuck or bounce ideas off of other dropshippers.
+
+II. Starting Your Dropshipping Business
+Selecting a Platform for Your Store
+With Dropshipping you really just need 3 things: A website capable of closing sales, a product to sell, and a way to reach potential customers. A lot of new dropshippers get stuck on building the website as there are never-ending ways of building a site these days and even no-site options such as Facebook Marketplace, eBay, Amazon, and Etsy.
+
+When we ran a poll last year r/Dropshipping overwhelmingly preferred one CMS over all other options: Shopify.
+
+See that poll here: https://www.reddit.com/r/dropshipping/comments/rv3ptc/mod_poll_best_website_platform_cms_for/
+
+Shopify is cheap but not free. As of publication the "Starter" plan is only $1 / month usd but is usually $5 / month usd. They have free competitors such as Shift4Shop, Weebly, Ecwid, Wix, and BigCartel.
+
+Shopify also has competitors that cost money without a way to use them for free, even if the CMS itself is free. Those include:
+
+WordPress+WooCommerce (free, but you will likely need paid plugins, a paid theme, and monthly hosting).
+
+BigCommerce
+
+Magento
+
+Squarespace
+
+LightSpeed
+
+Again, Shopify tends to win out against most competitors. In some cases WordPress+WooCommerce might make sense for you, especially if you are good at managing hosting or doing some light coding work and want to build custom things for your store eventually.
+
+Preferred Apps for Shopify
+The power of Shopify's simple to setup and use system is amplified by the third-party market of apps on their app store. These apps range in price from apps that are free to those that charge a modest monthly fee, and the range in application giving Shopify stores a ton of functionality not native to Shopify itself. App fees on Shopify apps help the developers maintain the code and keep updating it and pay for their server expenses to operate the app.
+
+This is a brief and non-comprehensive list of apps that are known to help Dropshipping merchants enhance their customer experience or increase sales in some fashion:
+
+SEO:Image Optimizer Page Speed App (Avada)
+URL: https://apps.shopify.com/avada-seo-suite
+Price: Free or $34.95/month
+
+What you can do: Compress images for faster page loading speed, more page speed options, broken link checker, meta tag optimization, alt attributes, and Google Search Console integration.
+
+Note: a recent price increase on their paid plan from $29/month to $34.95/month. You probably want to look for a cheaper or free alternative if they just keep increasing the price. SEO is important, but most is handled by Shopify. Biggest need is image compression and other page speed optimization.
+
+Jump Links
+URL: https://apps.shopify.com/toc
+Price: $1.99/month or $9.99/month
+
+What you can do: Add a Table of Contents to your Shopify blog posts automatically. If you write long-form blog posts with HTML headings these will be turned into a TOC. The higher plan level allows you to automatically promote related products which helps increase sales and builds internal linking.
+
+Note: Lots of recent upgrades, only app that automates adding products to your blog. Great fit for dropshippers doing content marketing. Write great content, rank that content with SEO or drive traffic with social media, and grow sales.
+
+Ryviu
+URL: https://apps.shopify.com/ryviu
+Price: Free, $6.99/month, $9.99/month, $19.99/month
+
+What you can do: Display reviews across your Shopify site wherever you want, import reviews with or without photos from a variety of sources, send emails to gather reviews from your own customers, add Question and Answer functionality to products.
+
+Note: You may want to be careful importing reviews from other providers. However, the rest of the toolkit is pretty solid.
+
+Ilana's JSON‑LD for SEO
+URL: https://apps.shopify.com/json-ld-for-seo
+Price: $399 one-time fee
+
+What you can do: Add rich Schema markup to your Shopify site in JSON-LD format. Enhances how your products appear in search results.
+
+Note: a recent price increase from $299 one-time to $399 one-time. Steep price for most. There are other ways to generate JSON-LD Schema for Shopify that are less expensive or even free if you know what you are doing.
+
+Pebblely AI URL: https://apps.shopify.com/pebblely-ai Price: Free, $19/month, $39/month
+
+What you can do: Pebblely allows you to make better product images using AI. Start with a source photo of your product and swap out the background for one of 17-pre defined photo-realistic backgrounds or describe your own to the AI.
+
+Shopify App Resources:
+Because there are so many Shopify Apps we thought you might find these resources useful in helping you select the right ones for your store.
+
+r/Dropshipping discussion on favorite Shopify App: https://www.reddit.com/r/dropshipping/comments/y6kpz3/mod_question_what_is_your_favorite_shopify_app/
+
+The best Shopify SEO apps reviewed: https://www.joeyoungblood.com/shopify-tips/shopify-seo-apps/
+
+The best Free Shopify apps: https://www.oberlo.com/blog/best-shopify-apps
+
+Most installed Shopify apps: https://storeleads.app/reports/shopify/most-installed-apps
+
+Popular Shopify apps based on votes: https://huntify.io/
+
+How to Select a Niche
+The number one tip successful dropshippers and merchants give to newcomers is "find the right niche and you'll be successful".
+
+Unfortunately this is usually where the discussion ends and the new dropshipper is left wondering what it means. First off a niche is defined in the context of business as "a specialized segment of the market for a particular kind of product or service." For example Walmart, Amazon, and Target try to carry every product a consumer might need or want, but Microcenter wants to carry wider selection of computers and related electronics and Nebraska Furniture Mart focuses on furniture. Niche's can be broad like those two examples or even more narrowly defined such as a business that only sells phone cases with unique designs or a business that only sells coffee tables.
+
+So, how do you know which niche to target? How narrow or broad should your niche be? Should you start with only one product or build a massive store overnight?
+
+Slow down there killer, let's take this in smaller chunks and answer each question one at a time.
+
+How do you know which niche to target?
+Selecting a niche is hard and there is no one real answer that fits every dropshipper. There are, however, some general rules to help you get started.
+
+Stick with what you know - If you know a lot about building robots, or computers, or drones, or dolls then consider a niche in those areas. Is one of your parents an interior designer and as such you learned a lot about bathroom design growing up? Then consider bathrooms to be your niche. Sticking with what you know gives you a big advantage over most of the competition in the marketplace because most of your competitors big and small will have no knowledge and zero experience in the industry.
+
+Pick a niche you are passionate about - Maybe you're a lawyer and discover that your real passion is Warhammer 40K. You could start looking at just Warhammer as your niche or board / card games in general. Similar to being knowledgeable about an industry, being passionate about what you dropship will give you a leg up on competitors who are just trying to make the most profit as quickly as possible.
+
+Pick a niche with big ticket items - The simplest ways to make a lot of money is to make a lot of sales in small amounts or a few big sales. Think about a niche where the consumers are willing to pay big money, even without experience or passion for it you might be able to sell a few products and make a big profit.
+
+Pick a niche with low prices and high margins - Another way to make money quick is to sell a lot of products at a cheap price that consumers consider a good price or even a deal. The pricing and volume of consumer need/want drives most of the sales here and your passion or knowledge might be less important.
+
+Pick a nice that you are comfortable with - I know you have read or seen videos about how you can get rich fast with dropshipping. And while possible, it is probably more the exception than the norm. The reality is you will be doing this for at least a few years if not longer. So do not sell adult toys if you do not want to look at them daily, do not sell hygiene products for the opposite gender if it makes you uncomfortable.
+
+The important thing to remember here is that NO ONE can tell you which niche to select. You can get input from family, friends, mentors, and even get-rich-quick influencers and you can get data from tools that track trends, but you have to make the decision on what to target. For example if you sell real estate as your full-time career and have zero interest in fitness, even if all of the people you trust and tools you use tell you that fitness is a winning product niche, you should avoid it and find something that might be less of a great target but that you can stick with.
+
+How narrow or broad should your niche be?
+That is up to you. A few things to keep in mind here there though:
+
+A narrow focus makes success easier in the short-term, but might provide friction to expanding your selection later.
+
+Single product or a few product stores using exact match or near exact match domains might sell well for a small period of time and perform well in SEO and could be good targets to resell later on if you do not want to stick with them, but often (not always) lack the branding potential for long-term success.
+
+A narrow focus is for easier to manage than a wide focus and vice versa. If you have only a little extra time to spare, then consider starting as small as possible.
+
+In some cases consumers consider a wide focus messy or untargeted but trust a narrow focus more and in other cases it is the exact opposite. Before deciding how wide to start you might do some cursory research or thought experiments. For example if you sell dehydrators for beef jerky and use the domain "BeefJerkyDehydrators.com" you will lose access to consumers who want to store fruits and vegetables or use it for other things, but you would win for anyone wanting to make just beef jerky.
+
+How to Find a Winning Product
+Due to character limits by Reddit this section is in the comments here: https://www.reddit.com/r/dropshipping/comments/11xm1fw/beginners_guide_to_dropshipping/jm44zqc/
+
+III. Marketing Your Dropshipping Store / Products
+Understanding and executing great marketing is paramount for your dropshipping venture to be successful. This is an incredibly deep topic, which we will only be able to touch on a little bit here.
+
+Possible Marketing Channels
+Before you spend any money on marketing, it is important that you understand what a marketing channel is and how you might use them. A marketing channel is essentially a tightly-related group of sources where you can run marketing or advertising campaigns. Marketers often think of these like "buckets" helping them to visualize where sales come from, understand what buckets provide the best sales for the money spent, what the cost of sales in each bucket might be, and if it would be possible to gain more sales from a certain bucket.
+
+Social Media Advertising - Also called "Paid Social" or referred to as just the channel (i.e. Facebook Advertising). This is a marketing channel where you use photos or videos + advertising copy to reach your target audience and convince them to purchase your product. You pay each platform a fee, often in terms of number of people/accounts reached, in clicks to your site, or for a sale.
+
+Organic Search - The marketing tactic that targets this channel is known as "Search Engine Optimization" or "SEO". This is where you attempt to position your website/pages higher in a general search engine by doing things that might give that engine signals that you are better to rank highly than other options. In most cases this takes time to drive sales and to be effective, but you do not pay the engine a penny. Instead your expenses here are focused on whatever you believe will gain the right collection of signals/scores to obtain the rankings you desire.
+
+Paid Search - Also called "PPC" or "Search Engine Marketing" or "Keyword Advertising". This is where you buy ads on a search engine based on keywords your target customers might be using. Typically these ads are paid for on a per click basis or a target cost for each sale made.
+
+Organic Social Media - Also known as "Social Media Marketing" or just "Social Media". This is where you/your store brand simply engage in online public forums collectively known as social media in hopes of driving sales. You can build your groups on Facebook, subreddits on Reddit, twitter accounts, etc... and try to gain as many members/followers as possible from your target audience. Then post messages / marketing materials to them.
+
+Content Marketing - This is where you create content that your target customers might find really interesting or useful or funny. These target customers then help you by sharing the content on your behalf, driving Word-of-Mouth, and building inbound traffic. Some of that traffic can be shown products that they might want to purchase. Content can include blog posts, infographics, YouTube videos, podcasts, etc...
+
+Email Marketing - This is where you send emails to non-customers or current customers to try and drive sales. You might also run your own email newsletter or buy ads in email newsletters and consider those part of this marketing channel.
+
+Podcast Advertising - This is where you buy ads on Podcasts your audience might listen to in hopes of driving sales.
+
+Out of Home - Also called "OOH" or "Traditional" this marketing channel includes things like billboards, bus benches, subway advertising, terrestrial radio, or other things that are often found by consumers while they are out and about in their city / area.
+
+Over the Top - Ads on video streaming provides such as Roku and Hulu are often called OTT.
+
+Influencer Marketing - Where you pay social media influencers with large followings to drive sales for your store.
+
+Public Relations - Also called simply "PR" this is where you hire a PR agency or consultant to help you develop campaigns that seek to gain organic media mentions in the press, which then drives branded searches, which drives traffic to your website.
+
+Referrals - A more nebulous channel where traffic and sales are derived from organic mentions that include links not placed or controlled by you, your staff, or your contractors/agencies. This is essentially tangential traffic that happened to come to your website and make a purchase and is difficult to build marketing plans for. For example if you did a PR promotion 4-years ago and a YouTuber talked about it, then included a link to this in their description, that link drove traffic, and some of those visitors purchased this might fall into your "Referral" channel because we know where they came from but did not use direct marketing to obtain the referring traffic. If this was a paid arrangement it would be our Influencer channel and if we determined it stemmed from our own social media work it would either go into our paid or organic social media channel. Because the origin is so hard to determine and because this channel is extremely difficult to target and optimize, especially as a beginner, you should just understand that it exists and focus efforts elsewhere knowing there will be some bleed over.
+
+What Marketing Channels Other Dropshippers Find Successful
+We polled this subreddit to find what marketing channel dropshippers found the most successful. You can view that poll here: https://www.reddit.com/r/dropshipping/comments/12avh86/mod_poll_what_marketing_channel_drives_the_most/
+
+We asked "What channel drives the most sales for your operation?"
+Here are the results:
+
+Paid Social - 50.0%
+
+Social Media (unpaid) - 21.73%
+
+SEO - 17.39%
+
+Content Marketing - 6.5%
+
+PPC - 4.3%
+
+Known Successful Marketing Approaches
+The sub will lend more details here later. Based on the above channels and experiences here are the approaches known to be successful. They are not always going to be successful:
+
+Make a 9x16 video showing how the product works (or hire someone to) and run this along with copy as a Facebook / Instagram / TikTok ad.
+
+Invest in QUALITY SEO tactics such as inbound PR for link building, writing great product descriptions, and making your site more technically sound.
+
+Pay a social media influencer to use your product for you. Works best on Instagram or Twitter or TikTok. FB Groups or Personal Facebook accounts might work too, but Facebook's algorithm destroys these kinds of posts on Pages.
+
+Build a closed Group and use it to sell or bounce ideas off of your audience. You can do this on Facebook, Reddit, Discord, or possibly even LinkedIn.
+
+Setup a Google Merchant Center account and gain free sales from Google or run Google Shopping Ads.
+
+Do Content Marketing or Curation using a blog and when it is a good fit recommend your related product(s) to readers. You can run ads to these, share them to your social media audience, use email marketing channel, or just allow them to bring in organic search traffic.
+
+Build a non-branded Humor-focused social media account. On Twitter, IG, TikTok, Facebook, YouTube, or maybe even Reddit build a social media account that is focused on being funny about a topic or topics your target audience might be interested in. Then post your products to them from time to time or use this audience to drive traffic to another marketing channel (i.e. content marketing, email marketing, or paid social retargeting to name a few). For example an IG meme page for Nursing life called "Nursing Memes" for a store that sells scrubs.
+
+more coming soon
+
+
+Upvote
+1.3K
+
+Downvote
+
+266
+Go to comments
+
+Share
+Join the conversation
+
+Sort by:
+
+Best
+
+Search Comments
+Expand comment search
+Comments Section
+u/joeyoungblood avatar
+joeyoungblood
+MOD
+•
+4y ago
+The question that immediately comes to every new dropshippers mind after deciding to jump in and after selecting a niche is "How do I find a winning product in my niche?". And it is one that causes more chaos and online arguments, generates more spam, and opens the door to more scammers than any other question in all of Dropshipping. Because, if you find a winning product in your niche (or not) and successfully market it before most others you beat market saturation and have a better chance at making those get-rich-quick gurus look like the most honest people online.
+
+Before starting on this journey you should know one immutable fact: There are no secrets all of this is available to millions of other dropshippers globally. Anyone trying to sell you a secret way to find new products that could win is probably going to scam you or at least sell you common knowledge you could have gotten for free with a few minutes on a search engine (note: new marketing tactics, ad formats, or SaaS tools might be limited exceptions).
+
+What is a Winning Dropshipping Product Anyways?
+A winning product has a few traits that make it desirable to dropshippers:
+
+It can be resold by a dropshipper (very important)
+
+It can be resold for a decent profit margin (at least 25% markup)
+
+It either currently has consumer demand or solves a problem that might generate more demand soon
+
+It has a clearly defined target market or target markets
+
+It is produced at a 'good' quality level
+
+These traits are important as they provide the basic groundwork for finding a winning product that allows you to make a profit by selling something with demand and that won't upset your customers. Probably a good time to note that the cheapest customer you will ever acquire is someone who already made a purchase from you and was happy with it.
+
+You might consider other traits on top of those mentioned above but these would probably be "nice to have" traits that just make your life easier or your sales better.
+
+Automation of sales via Shopify app or web portal
+
+Simplified sales process to easily enter bulk orders
+
+High-quality imagery you are allowed to use
+
+Social media ready video content produced by the manufacturer you can use in posts and ads
+
+Manufacturer produced whitelabel videos you can add to a product page such as testimonial videos or how to videos
+
+Specification documents for the product
+
+Warranty or Guarantee from the manufacturer
+
+Top quality product and brand
+
+Manufacturer who gives partners incentives with increasing sales (i.e. provides an ad budget, or lower product cost, etc...)
+
+Bulk ordering pricing from manufacturer
+
+Where to Find Winning Products for Dropshipping
+There are few if not zero places that can tell you emphatically that a specific product is a winning choice. However, there are quite a few places where you can get ideas on what to sell in your selected niche.
+
+Amazon Best Sellers: https://www.amazon.com/Best-Sellers/zgbs This breaks down best selling products on the world's larget ecommerce site by category making it super easy to navigate through and find ideas.
+
+Amazon Interesting Finds: https://www.amazon.com/gcx/Interesting-Finds/gfhz/events/ref=gcx_lstrdb?categoryId=interesting-finds
+
+AliExpress Weekly Best Selling: https://sale.aliexpress.com/__pc/bestselling.htm
+
+AliExpress Hot Products: https://sale.aliexpress.com/__pc/hot-products.htm
+
+eBay Best Selling Items: https://export.ebay.com/en/marketing/analytics/top-selling-categories/
+This unfortunately does not highly specific products, but does show product categories that are recently popular.
+
+Etsy Trending Items: https://www.etsy.com/market/trending_now
+
+Etsy Best Selling Items: https://www.etsy.com/market/best_selling_items
+
+Walmart Best Sellers: https://www.walmart.com/shop/best-sellers A frequently updated list of the best selling items from Walmart.com, you will note some similarities and differences between this and Amazon's above.
+
+Target Best Sellers: Some categories on the Target website have best selling product pages, but most do not. You have to visit the category you are researching (i.e. what matches your niche) then look at the sub categories and see if they have a 'best sellers' listed.
+
+For example here is the best sellers list for the makeup category: https://www.target.com/c/makeup-best-sellers/-/N-5jm6r
+
+Shopify's Best Dropshipping Products List: https://www.shopify.com/blog/best-dropshipping-products An annual list where Shopify posts what they think are the best products to sell for the coming new year. Like the eBay list above this doesn't give exact specific products but more general product types/categories.
+
+WatchCount (for ebay): http://www.watchcount.com/ A tool that examines how many people are watching auctions / sales for specific products
+
+Wish Best Selling List: https://www.wish.com/search/best-selling-items The ecommerce site/app Wish lists their best selling items but does not break them down by category. Instead you have to scroll down and the page uses and infinite scroll to show more and more best selling items.
+
+Wish Best Sellers: https://www.wish.com/search/best-sellers A second page by Wish which offers a completely different set of best selling items. There is no explanation for why the two pages are different and this one also uses and infinite scroll without the ability to see only a specific category
+
+Other Tools and Resources For Finding Winning Products: There are a lot of other tools and resources you can use to help you find a winning product
+
+Pinterest Trends: https://trends.pinterest.com/
+
+Google Trends: https://trends.google.com/trends/
+
+Shut up and Take My Money: r/shutupandtakemymoney/
+
+Sell the Trend: https://www.sellthetrend.com/
+
+NicheScraper: https://nichescraper.com/
+
+Ecom Hunt: https://ecomhunt.com/
+
+Dropship Spy: https://www.dropship-spy.com/
+
+Thieve: https://thieve.co/
+
+ScrapWave: https://scrapwave.com/
+
+Unicorn Smasher (Chrome Extension): https://chrome.google.com/webstore/detail/unicorn-smasher/igajbpknpbdaknnmhpbolfidbhcdfokg
+
+Best Products: https://www.bestproducts.com/
+
+Aftership Top 100 Stores: https://www.aftership.com/store-list/top-100-ecommerces-stores
+
+AliShark: https://alishark.com/
+
+AutoDS: https://www.autods.com/
+
+Minea: https://minea.com/
+
+Dropispy: https://dropispy.com/
+
+SalesSource: https://salesource.com/
+
+Also consider looking at:
+
+Your competitor's Meta/Facebook/IG Ad Library (i.e. current running ads)
+
+Your competitor's Google / Search Ads (using a tool that scapes this data)
+
+Your competitor's New items collection or a similar cateogry/collection they might have
+
+Should you start with only one product or build a massive store overnight?
+A massive store (often called a General Store in the dropshipping industry) with say 1,000 SKUs and 30 different providers will be extremely painful to manage. Unless there is some way you find to automate this or you establish solid SOPs with a team of VAs / Employees, then it does not make much sense. There are some factory direct providers that have large volumes of SKUs that are all in the same niche and have developed simplified or near-automated processes to make orders on behalf of your customers. However, others like Oberlo have failed to tame large markets like Ali Express and gone under.
+
+Would also avoid going too big if you are not 100% sold on the niche you selected and make sure that you can profit off of the products you do carry before expanding and growing to a bigger footprint.
