@@ -1,0 +1,48 @@
+{%- comment -%}
+  DropS: delivery date estimate shown on the product page.
+  Uses theme settings (Theme settings → DropS store): handling days, transit min/max (business days), order cut-off hour.
+  Dates are calculated in the browser, skipping Saturdays and Sundays.
+  Usage: {% render 'drops-delivery-estimate', block: block %}
+{%- endcomment -%}
+{%- liquid
+  assign handling = settings.drops_handling_days | default: 1
+  assign min_days = settings.drops_transit_min | default: 3
+  assign max_days = settings.drops_transit_max | default: 7
+  assign cutoff = settings.drops_cutoff_hour | default: 14
+-%}
+<div
+  class="drops-delivery"
+  data-handling="{{ handling }}"
+  data-min="{{ min_days }}"
+  data-max="{{ max_days }}"
+  data-cutoff="{{ cutoff }}"
+  data-locale="{{ request.locale.iso_code }}"
+  {{ block.shopify_attributes }}
+>
+  <span class="svg-wrapper">{{- 'icon-truck.svg' | inline_asset_content -}}</span>
+  <p class="drops-delivery__text">
+    {{ block.settings.prefix | default: 'Estimated delivery:' | escape }}
+    <strong class="drops-delivery__dates">{{ min_days | plus: handling }}–{{ max_days | plus: handling }} business days</strong>
+  </p>
+</div>
+<script>
+  (function () {
+    var root = document.currentScript.previousElementSibling;
+    if (!root || !root.classList.contains('drops-delivery')) return;
+    function addBusinessDays(date, days) {
+      var d = new Date(date);
+      while (days > 0) {
+        d.setDate(d.getDate() + 1);
+        if (d.getDay() !== 0 && d.getDay() !== 6) days--;
+      }
+      return d;
+    }
+    var now = new Date();
+    var handling = parseInt(root.dataset.handling, 10);
+    if (now.getHours() >= parseInt(root.dataset.cutoff, 10) || now.getDay() === 0 || now.getDay() === 6) handling += 1;
+    var fmt = new Intl.DateTimeFormat(root.dataset.locale || undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+    var from = addBusinessDays(now, handling + parseInt(root.dataset.min, 10));
+    var to = addBusinessDays(now, handling + parseInt(root.dataset.max, 10));
+    root.querySelector('.drops-delivery__dates').textContent = fmt.format(from) + ' – ' + fmt.format(to);
+  })();
+</script>

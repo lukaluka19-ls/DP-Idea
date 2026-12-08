@@ -1,0 +1,38 @@
+{%- comment -%}
+  DropS: free-shipping progress bar (raises order value).
+  Threshold comes from Theme settings → DropS store → "Free shipping threshold" (in the store currency, whole units).
+  It must match the free-shipping rate set in Shopify admin → Settings → Shipping.
+  Usage: {% render 'drops-free-shipping-bar', block: block %}
+{%- endcomment -%}
+{%- assign threshold = settings.drops_free_shipping_threshold | default: 0 | times: 100 -%}
+{%- if threshold > 0 -%}
+  {%- liquid
+    assign remaining = threshold | minus: cart.total_price
+    if remaining < 0
+      assign remaining = 0
+    endif
+    assign progress = cart.total_price | times: 100 | divided_by: threshold
+    if progress > 100
+      assign progress = 100
+    endif
+  -%}
+  <div class="drops-ship-bar" {{ block.shopify_attributes }}>
+    <p class="drops-ship-bar__text">
+      {%- if remaining > 0 -%}
+        Add <strong>{{ remaining | money }}</strong> more for <strong>free shipping</strong>
+      {%- else -%}
+        <strong>You unlocked free shipping</strong>
+      {%- endif -%}
+    </p>
+    <div
+      class="drops-ship-bar__track"
+      role="progressbar"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="{{ progress }}"
+      aria-label="Progress to free shipping"
+    >
+      <span class="drops-ship-bar__fill" style="width: {{ progress }}%"></span>
+    </div>
+  </div>
+{%- endif -%}

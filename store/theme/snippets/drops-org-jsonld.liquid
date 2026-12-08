@@ -1,0 +1,24 @@
+{%- comment -%}
+  DropS: organisation-level structured data with the return policy (Google Merchant / rich results).
+  Values come from Theme settings → DropS store. Rendered once in layout/theme.liquid.
+{%- endcomment -%}
+{%- assign countries = settings.drops_ship_countries | default: 'DE' | remove: ' ' | split: ',' -%}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineStore",
+    "name": {{ shop.name | json }},
+    "url": {{ request.origin | append: routes.root_url | json }},
+    {%- if settings.drops_support_email != blank %}
+    "email": {{ settings.drops_support_email | json }},
+    {%- endif %}
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": {{ countries | json }},
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": {{ settings.drops_return_days | default: 30 }},
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": {% if settings.drops_free_returns %}"https://schema.org/FreeReturn"{% else %}"https://schema.org/ReturnFeesCustomerResponsibility"{% endif %}
+    }
+  }
+</script>

@@ -1,0 +1,152 @@
+{%- comment -%}
+  DropS: "Complete Desk Setup" bundle builder.
+  Shows the selected products with checkboxes, the combined price and adds all checked items to the cart at once.
+  The discount itself must be an automatic discount in Shopify admin (Discounts → Automatic → "Buy X get Y" or
+  "Amount off products" with a minimum quantity). The "discount_note" setting is only a label, so keep both in sync.
+{%- endcomment -%}
+{%- liquid
+  assign bundle_products = section.settings.products
+  assign total = 0
+  assign count = 0
+-%}
+<div class="drops-bundle color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="drops-bundle__heading {{ section.settings.heading_size }}">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}
+      <div class="drops-bundle__text rte">{{ section.settings.text }}</div>
+    {%- endif -%}
+
+    {%- if bundle_products == blank or bundle_products.count == 0 -%}
+      <p class="drops-bundle__empty">Select 2-4 products for this bundle in the theme editor.</p>
+    {%- else -%}
+      <form class="drops-bundle__form" data-section-id="{{ section.id }}">
+        <ul class="drops-bundle__list" role="list">
+          {%- for p in bundle_products -%}
+            {%- assign v = p.selected_or_first_available_variant -%}
+            {%- if v.available -%}
+              {%- assign total = total | plus: v.price -%}
+              {%- assign count = count | plus: 1 -%}
+            {%- endif -%}
+            <li class="drops-bundle__item{% unless v.available %} is-unavailable{% endunless %}">
+              <label class="drops-bundle__label">
+                <input
+                  type="checkbox"
+                  name="items"
+                  value="{{ v.id }}"
+                  data-price="{{ v.price }}"
+                  {% if v.available %}
+                    checked
+                  {% else %}
+                    disabled
+                  {% endif %}
+                >
+                {%- if p.featured_image -%}
+                  {{
+                    p.featured_image
+                    | image_url: width: 160
+                    | image_tag: loading: 'lazy', width: 80, height: 80, class: 'drops-bundle__img', alt: p.title
+                  }}
+                {%- endif -%}
+                <span class="drops-bundle__name">{{ p.title | escape }}</span>
+                <span class="drops-bundle__price">
+                  {%- if v.available -%}{{ v.price | money }}{%- else -%}Sold out{%- endif -%}
+                </span>
+              </label>
+            </li>
+          {%- endfor -%}
+        </ul>
+        <div class="drops-bundle__summary">
+          <p>
+            Total: <strong class="drops-bundle__total">{{ total | money }}</strong>
+            <span class="drops-bundle__count">({{ count }} items)</span>
+          </p>
+          {%- if section.settings.discount_note != blank -%}
+            <p class="drops-bundle__note caption">{{ section.settings.discount_note | escape }}</p>
+          {%- endif -%}
+          <button type="submit" class="button button--primary drops-bundle__submit">
+            {{ section.settings.button_label | default: 'Add bundle to cart' | escape }}
+          </button>
+          <p class="drops-bundle__error caption" role="alert" hidden></p>
+        </div>
+      </form>
+    {%- endif -%}
+  </div>
+</div>
+
+<script>
+  (function () {
+    var form = document.querySelector('.drops-bundle__form[data-section-id="{{ section.id }}"]');
+    if (!form) return;
+    var moneyFormat = {{ shop.money_format | json }};
+    function formatMoney(cents) {
+      var value = (cents / 100).toFixed(2);
+      return moneyFormat.replace(/\{\{\s*(\w+)\s*\}\}/, function (_, key) {
+        if (key.indexOf('comma') !== -1) return value.replace('.', ',');
+        if (key.indexOf('no_decimals') !== -1) return Math.round(cents / 100).toString();
+        return value;
+      });
+    }
+    function update() {
+      var boxes = form.querySelectorAll('input[name="items"]:checked');
+      var sum = 0;
+      boxes.forEach(function (b) { sum += parseInt(b.dataset.price, 10); });
+      form.querySelector('.drops-bundle__total').textContent = formatMoney(sum);
+      form.querySelector('.drops-bundle__count').textContent = '(' + boxes.length + ' items)';
+      form.querySelector('.drops-bundle__submit').disabled = boxes.length === 0;
+    }
+    form.addEventListener('change', update);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var items = Array.prototype.map.call(form.querySelectorAll('input[name="items"]:checked'), function (b) {
+        return { id: parseInt(b.value, 10), quantity: 1 };
+      });
+      if (!items.length) return;
+      var btn = form.querySelector('.drops-bundle__submit');
+      var err = form.querySelector('.drops-bundle__error');
+      btn.disabled = true;
+      err.hidden = true;
+      fetch(window.Shopify && window.Shopify.routes ? window.Shopify.routes.root + 'cart/add.js' : '/cart/add.js', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ items: items })
+      })
+        .then(function (r) { if (!r.ok) throw new Error('add failed'); return r.json(); })
+        .then(function () { window.location.href = {{ routes.cart_url | json }}; })
+        .catch(function () {
+          err.textContent = 'Could not add the bundle. Please try again or add items one by one.';
+          err.hidden = false;
+          btn.disabled = false;
+        });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "DropS: bundle builder",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Complete your desk setup" },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ],
+      "default": "h1"
+    },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Light bar, laptop stand and desk mat: everything for a clean, glare-free setup.</p>" },
+    { "type": "product_list", "id": "products", "label": "Bundle products", "limit": 4 },
+    { "type": "text", "id": "discount_note", "label": "Discount label (must match an automatic discount in admin)", "default": "Bundle discount applied at checkout" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Add bundle to cart" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "DropS: bundle builder" }]
+}
+{% endschema %}

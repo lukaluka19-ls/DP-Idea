@@ -1,0 +1,99 @@
+/* DropS custom blocks. Uses Dawn's CSS variables so colour schemes keep working. */
+
+.drops-delivery {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+.drops-delivery .svg-wrapper {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+}
+.drops-delivery__text {
+  margin: 0;
+}
+
+.drops-ship-bar {
+  margin: 1.2rem 0;
+}
+.drops-ship-bar__text {
+  margin: 0 0 0.6rem;
+}
+.drops-ship-bar__track {
+  height: 0.6rem;
+  border-radius: 0.3rem;
+  background: rgba(var(--color-foreground), 0.1);
+  overflow: hidden;
+}
+.drops-ship-bar__fill {
+  display: block;
+  height: 100%;
+  border-radius: 0.3rem;
+  background: rgb(var(--color-button));
+  transition: width 0.3s ease;
+}
+
+.drops-price-history {
+  margin: 0.4rem 0 0;
+  color: rgba(var(--color-foreground), 0.75);
+}
+
+.drops-bundle {
+  padding: 4rem 0;
+}
+.drops-bundle__list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  display: grid;
+  gap: 1rem;
+}
+.drops-bundle__label {
+  display: grid;
+  grid-template-columns: auto 8rem 1fr auto;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1rem 1.4rem;
+  border: 0.1rem solid rgba(var(--color-foreground), 0.15);
+  border-radius: var(--inputs-radius, 0.4rem);
+  cursor: pointer;
+}
+.drops-bundle__item.is-unavailable .drops-bundle__label {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.drops-bundle__img {
+  width: 8rem;
+  height: 8rem;
+  object-fit: cover;
+  border-radius: 0.4rem;
+}
+.drops-bundle__price {
+  font-weight: 600;
+}
+.drops-bundle__summary {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 44rem;
+}
+.drops-bundle__summary p {
+  margin: 0;
+}
+.drops-bundle__error {
+  color: rgb(var(--color-foreground));
+}
+
+@media screen and (max-width: 749px) {
+  .drops-bundle__label {
+    grid-template-columns: auto 6rem 1fr;
+  }
+  .drops-bundle__img {
+    width: 6rem;
+    height: 6rem;
+  }
+  .drops-bundle__price {
+    grid-column: 3;
+  }
+}

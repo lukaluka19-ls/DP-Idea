@@ -1,0 +1,21 @@
+{%- comment -%}
+  DropS: EU Omnibus price note.
+  When a variant is on sale (compare-at price > price), EU law requires the reference price
+  to be the LOWEST price of the previous 30 days. Store it in the product metafield
+  custom.lowest_price_30d (type: money) and this block shows it.
+  If the metafield is missing while a sale is shown, nothing is printed and a console warning helps catch it.
+  Usage: {% render 'drops-price-history', product: product, block: block %}
+{%- endcomment -%}
+{%- assign variant = product.selected_or_first_available_variant -%}
+{%- assign lowest = product.metafields.custom.lowest_price_30d.value -%}
+{%- if variant.compare_at_price > variant.price -%}
+  {%- if lowest != blank -%}
+    <p class="drops-price-history caption" {{ block.shopify_attributes }}>
+      Lowest price in the last 30 days: {{ lowest | money }}
+    </p>
+  {%- else -%}
+    <script>
+      console.warn('DropS: "{{ product.handle }}" shows a sale price but has no custom.lowest_price_30d metafield (EU Omnibus rule).');
+    </script>
+  {%- endif -%}
+{%- endif -%}
