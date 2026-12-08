@@ -1,3 +1,5 @@
 node_modules/
 *.html
 ~$*
+tools/kpi-report.csv
+.env
